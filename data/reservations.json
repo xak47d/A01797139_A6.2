@@ -1,0 +1,16 @@
+[
+  {
+    "reservation_id": "R001",
+    "customer_id": "C001",
+    "hotel_id": "H001",
+    "room_number": 1,
+    "status": "active"
+  },
+  {
+    "reservation_id": "R002",
+    "customer_id": "C002",
+    "hotel_id": "H002",
+    "room_number": 2,
+    "status": "canceled"
+  }
+]

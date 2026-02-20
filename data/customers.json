@@ -1,0 +1,14 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Ana Torres",
+    "email": "ana@example.com",
+    "phone": "8181002000"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Pedro Ruiz",
+    "email": "pedro@example.com",
+    "phone": "5512345678"
+  }
+]

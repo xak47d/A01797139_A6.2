@@ -1,0 +1,14 @@
+[
+  {
+    "hotel_id": "H001",
+    "name": "Hotel Central",
+    "location": "Monterrey",
+    "total_rooms": 12
+  },
+  {
+    "hotel_id": "H002",
+    "name": "Costa Azul",
+    "location": "Cancun",
+    "total_rooms": 8
+  }
+]

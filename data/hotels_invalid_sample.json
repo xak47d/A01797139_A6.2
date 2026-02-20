@@ -1,0 +1,12 @@
+[
+  {
+    "hotel_id": "HX01",
+    "name": "Broken Hotel",
+    "location": "Nowhere",
+    "total_rooms": 2
+  },
+  "this_is_not_a_valid_record",
+  {
+    "hotel_id": "HX02"
+  }
+]

@@ -1,0 +1,7 @@
+[tool.coverage.run]
+branch = true
+source = ["src/reservation_system"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 85
